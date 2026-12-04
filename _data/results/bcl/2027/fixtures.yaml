@@ -488,7 +488,7 @@ bcl-division-2:
     awayteam: Leighton Buzzard C
     date: Thu 3 Dec 26
     time: "19:30"
-    status: OU
+    status: OV
     result: 2½ - 2½
 
   - id: bcl-division-2-thu-3-dec-26-bedford-e-v-milton-keynes-c
@@ -496,7 +496,7 @@ bcl-division-2:
     awayteam: Milton Keynes C
     date: Thu 3 Dec 26
     time: "19:30"
-    status: OU
+    status: OV
     result: 1 - 4
 
   - id: bcl-division-2-tue-8-dec-26-university-of-bedfordshire-v-bedford-c
