@@ -95,7 +95,7 @@ bcl-division-1:
     date: Thu 3 Dec 26
     time: "19:30"
     status: OU
-    result: 0 - 0
+    result: 1½ - 3½
 
   - id: bcl-division-1-thu-10-dec-26-bedford-a-v-milton-keynes-b
     hometeam: Bedford A
@@ -489,7 +489,7 @@ bcl-division-2:
     date: Thu 3 Dec 26
     time: "19:30"
     status: OU
-    result: 0 - 0
+    result: 2½ - 2½
 
   - id: bcl-division-2-thu-3-dec-26-bedford-e-v-milton-keynes-c
     hometeam: Bedford E
@@ -497,7 +497,7 @@ bcl-division-2:
     date: Thu 3 Dec 26
     time: "19:30"
     status: OU
-    result: 0 - 0
+    result: 1 - 4
 
   - id: bcl-division-2-tue-8-dec-26-university-of-bedfordshire-v-bedford-c
     hometeam: University of Bedfordshire

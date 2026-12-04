@@ -716,6 +716,71 @@ bcl-division-1:
       color: W
       team: Luton A
 
+  - fixture: bcl-division-1-thu-3-dec-26-milton-keynes-b-v-leighton-buzzard-a
+    result: 1 - 0(def)
+    home:
+      name: Smith, Graham
+      rating: 1950
+      color: B
+      team: Milton Keynes B
+    away:
+      name: Kenworthy, Gary
+      rating: 2065
+      color: W
+      team: Leighton Buzzard A
+
+  - fixture: bcl-division-1-thu-3-dec-26-milton-keynes-b-v-leighton-buzzard-a
+    result: 0 - 1
+    home:
+      name: Asante, Joseph
+      rating: 1755
+      color: W
+      team: Milton Keynes B
+    away:
+      name: Hunt, Peter
+      rating: 1982
+      color: B
+      team: Leighton Buzzard A
+
+  - fixture: bcl-division-1-thu-3-dec-26-milton-keynes-b-v-leighton-buzzard-a
+    result: 0 - 1
+    home:
+      name: Heath, Alan
+      rating: 1844
+      color: B
+      team: Milton Keynes B
+    away:
+      name: Law, Stephen
+      rating: 1943
+      color: W
+      team: Leighton Buzzard A
+
+  - fixture: bcl-division-1-thu-3-dec-26-milton-keynes-b-v-leighton-buzzard-a
+    result: ½ - ½
+    home:
+      name: Spigapiena, Giuseppe
+      rating: 1763
+      color: W
+      team: Milton Keynes B
+    away:
+      name: Matthews, Adrian MS
+      rating: 1815
+      color: B
+      team: Leighton Buzzard A
+
+  - fixture: bcl-division-1-thu-3-dec-26-milton-keynes-b-v-leighton-buzzard-a
+    result: 0 - 1
+    home:
+      name: Bhalla, Sumit
+      rating: 1494
+      color: B
+      team: Milton Keynes B
+    away:
+      name: Taylor, Alistair
+      rating: 1835
+      color: W
+      team: Leighton Buzzard A
+
 
 bcl-division-2:
   - fixture: bcl-division-2-thu-1-oct-26-open-university-v-milton-keynes-d
@@ -1887,4 +1952,134 @@ bcl-division-2:
       rating: 1412
       color: W
       team: Bedford E
+
+  - fixture: bcl-division-2-thu-3-dec-26-milton-keynes-d-v-leighton-buzzard-c
+    result: ½ - ½
+    home:
+      name: Athanasopoulos, Stavros
+      rating: 1873
+      color: B
+      team: Milton Keynes D
+    away:
+      name: Valentine, Brian J
+      rating: 1882
+      color: W
+      team: Leighton Buzzard C
+
+  - fixture: bcl-division-2-thu-3-dec-26-milton-keynes-d-v-leighton-buzzard-c
+    result: 1 - 0
+    home:
+      name: Evans, Thomas
+      rating: 1748
+      color: W
+      team: Milton Keynes D
+    away:
+      name: Williamson, Kevin J
+      rating: 1839
+      color: B
+      team: Leighton Buzzard C
+
+  - fixture: bcl-division-2-thu-3-dec-26-milton-keynes-d-v-leighton-buzzard-c
+    result: 0 - 1
+    home:
+      name: Mabogunje, Olajide
+      rating: 1610
+      color: B
+      team: Milton Keynes D
+    away:
+      name: Clarke, Peter C
+      rating: 1915
+      color: W
+      team: Leighton Buzzard C
+
+  - fixture: bcl-division-2-thu-3-dec-26-milton-keynes-d-v-leighton-buzzard-c
+    result: 0 - 1
+    home:
+      name: Keane, Richard C
+      rating: 1552
+      color: W
+      team: Milton Keynes D
+    away:
+      name: Woodward, Ian P
+      rating: 1722
+      color: B
+      team: Leighton Buzzard C
+
+  - fixture: bcl-division-2-thu-3-dec-26-milton-keynes-d-v-leighton-buzzard-c
+    result: 1 - 0
+    home:
+      name: Burse, Rikin
+      rating: 1590
+      color: B
+      team: Milton Keynes D
+    away:
+      name: Nash, Matthew
+      rating: 0000
+      color: W
+      team: Leighton Buzzard C
+
+  - fixture: bcl-division-2-thu-3-dec-26-bedford-e-v-milton-keynes-c
+    result: 1 - 0
+    home:
+      name: Taylor, Alex
+      rating: 1890
+      color: B
+      team: Bedford E
+    away:
+      name: Ward, George
+      rating: 1772
+      color: W
+      team: Milton Keynes C
+
+  - fixture: bcl-division-2-thu-3-dec-26-bedford-e-v-milton-keynes-c
+    result: 0 - 1
+    home:
+      name: Madhadi, Rishik
+      rating: 1459
+      color: W
+      team: Bedford E
+    away:
+      name: Wells, Dave
+      rating: 1627
+      color: B
+      team: Milton Keynes C
+
+  - fixture: bcl-division-2-thu-3-dec-26-bedford-e-v-milton-keynes-c
+    result: 0 - 1
+    home:
+      name: Walker, Nigel B
+      rating: 1451
+      color: B
+      team: Bedford E
+    away:
+      name: Solloway, Colin J
+      rating: 1611
+      color: W
+      team: Milton Keynes C
+
+  - fixture: bcl-division-2-thu-3-dec-26-bedford-e-v-milton-keynes-c
+    result: 0 - 1
+    home:
+      name: Graf, Francesco
+      rating: 1283
+      color: W
+      team: Bedford E
+    away:
+      name: McNamara, John
+      rating: 1580
+      color: B
+      team: Milton Keynes C
+
+  - fixture: bcl-division-2-thu-3-dec-26-bedford-e-v-milton-keynes-c
+    result: 0 - 1
+    home:
+      name: Page, Doug
+      rating: 0959
+      color: B
+      team: Bedford E
+    away:
+      name: McKeon, John E
+      rating: 1366
+      color: W
+      team: Milton Keynes C
 

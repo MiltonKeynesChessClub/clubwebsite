@@ -2,13 +2,13 @@
 
 bcl-division-1:
   - team: Leighton Buzzard A
-    played: 3
-    won: 2
+    played: 4
+    won: 3
     drawn: 1
     lost: 0
-    for: 9
-    against: 6
-    points: 5
+    for: 12½
+    against: 7½
+    points: 7
 
   - team: Bedford A
     played: 3
@@ -56,24 +56,24 @@ bcl-division-1:
     points: 3
 
   - team: Milton Keynes B
-    played: 3
+    played: 4
     won: 0
     drawn: 1
-    lost: 2
-    for: 3½
-    against: 11½
+    lost: 3
+    for: 5
+    against: 15
     points: 1
 
 
 bcl-division-2:
   - team: Leighton Buzzard C
-    played: 4
+    played: 5
     won: 4
-    drawn: 0
+    drawn: 1
     lost: 0
-    for: 14½
-    against: 5½
-    points: 8
+    for: 17
+    against: 8
+    points: 9
 
   - team: Open University
     played: 5
@@ -102,6 +102,15 @@ bcl-division-2:
     against: 9
     points: 5
 
+  - team: Milton Keynes D
+    played: 6
+    won: 1
+    drawn: 2
+    lost: 3
+    for: 13½
+    against: 16½
+    points: 4
+
   - team: University of Bedfordshire
     played: 5
     won: 1
@@ -111,30 +120,21 @@ bcl-division-2:
     against: 13½
     points: 3
 
-  - team: Milton Keynes D
-    played: 5
-    won: 1
-    drawn: 1
-    lost: 3
-    for: 11
-    against: 14
-    points: 3
-
   - team: Bedford E
-    played: 5
+    played: 6
     won: 1
     drawn: 1
-    lost: 3
-    for: 10
-    against: 15
+    lost: 4
+    for: 11
+    against: 19
     points: 3
 
   - team: Milton Keynes C
-    played: 3
-    won: 0
+    played: 4
+    won: 1
     drawn: 1
     lost: 2
-    for: 5
-    against: 10
-    points: 1
+    for: 9
+    against: 11
+    points: 3
 

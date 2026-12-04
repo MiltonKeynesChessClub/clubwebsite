@@ -33,9 +33,9 @@ bcl-division-1:
       best_win_opponent_rating: 1882
   Milton Keynes B:
     alan-heath:
-      played: 2
+      played: 3
       won: 0
-      lost: 2
+      lost: 3
       drawn: 0
     colin-solloway:
       played: 1
@@ -43,10 +43,10 @@ bcl-division-1:
       lost: 1
       drawn: 0
     giuseppe-spigapiena:
-      played: 3
+      played: 4
       won: 1
       lost: 2
-      drawn: 0
+      drawn: 1
       best_win_opponent_rating: 1866
     graham-smith:
       played: 3
@@ -55,15 +55,15 @@ bcl-division-1:
       drawn: 0
       best_win_opponent_rating: 1815
     joseph-asante:
-      played: 3
+      played: 4
       won: 1
-      lost: 2
+      lost: 3
       drawn: 0
       best_win_opponent_rating: 1915
     sumit-bhalla:
-      played: 2
+      played: 3
       won: 0
-      lost: 2
+      lost: 3
       drawn: 0
     vincent-edwards:
       played: 1
@@ -73,28 +73,31 @@ bcl-division-1:
 bcl-division-2:
   Milton Keynes C:
     colin-solloway:
-      played: 2
-      won: 0
+      played: 3
+      won: 1
       lost: 0
       drawn: 2
+      best_win_opponent_rating: 1451
     dave-wells:
-      played: 3
-      won: 0
+      played: 4
+      won: 1
       lost: 2
       drawn: 1
+      best_win_opponent_rating: 1459
     george-ward:
-      played: 3
+      played: 4
       won: 0
-      lost: 1
+      lost: 2
       drawn: 2
     john-mckeon:
-      played: 3
-      won: 0
+      played: 4
+      won: 1
       lost: 1
       drawn: 2
+      best_win_opponent_rating: 959
     john-mcnamara:
-      played: 2
-      won: 1
+      played: 3
+      won: 2
       lost: 1
       drawn: 0
       best_win_opponent_rating: 1610
@@ -115,25 +118,25 @@ bcl-division-2:
       lost: 2
       drawn: 1
     olajide-mabogunje:
-      played: 4
+      played: 5
       won: 0
-      lost: 2
+      lost: 3
       drawn: 2
     richard-keane:
-      played: 5
+      played: 6
       won: 1
-      lost: 2
+      lost: 3
       drawn: 2
       best_win_opponent_rating: 1029
     rikin-burse:
-      played: 5
-      won: 3
+      played: 6
+      won: 4
       lost: 1
       drawn: 1
       best_win_opponent_rating: 1317
     thomas-evans:
-      played: 5
-      won: 1
+      played: 6
+      won: 2
       lost: 2
       drawn: 2
       best_win_opponent_rating: 1970
