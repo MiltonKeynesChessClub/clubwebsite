@@ -2083,3 +2083,68 @@ bcl-division-2:
       color: W
       team: Milton Keynes C
 
+  - fixture: bcl-division-2-tue-8-dec-26-university-of-bedfordshire-v-bedford-c
+    result: ½ - ½
+    home:
+      name: Doggett, Christopher
+      rating: 1970
+      color: B
+      team: University of Bedfordshire
+    away:
+      name: Collacott, Nick
+      rating: 2011
+      color: W
+      team: Bedford C
+
+  - fixture: bcl-division-2-tue-8-dec-26-university-of-bedfordshire-v-bedford-c
+    result: 1 - 0
+    home:
+      name: Gladysz, Marek
+      rating: 1751
+      color: W
+      team: University of Bedfordshire
+    away:
+      name: Bodily, Richard T
+      rating: 1987
+      color: B
+      team: Bedford C
+
+  - fixture: bcl-division-2-tue-8-dec-26-university-of-bedfordshire-v-bedford-c
+    result: ½ - ½
+    home:
+      name: Juhasz, Aleksandar
+      rating: 1550
+      color: B
+      team: University of Bedfordshire
+    away:
+      name: Walker, Robert S
+      rating: 1703
+      color: W
+      team: Bedford C
+
+  - fixture: bcl-division-2-tue-8-dec-26-university-of-bedfordshire-v-bedford-c
+    result: 0 - 1
+    home:
+      name: Lewis, Richard
+      rating: 1350
+      color: W
+      team: University of Bedfordshire
+    away:
+      name: Potts, Alexander
+      rating: 1672
+      color: B
+      team: Bedford C
+
+  - fixture: bcl-division-2-tue-8-dec-26-university-of-bedfordshire-v-bedford-c
+    result: 0 - 1
+    home:
+      name: Khan, Yusuf
+      rating: 1267
+      color: B
+      team: University of Bedfordshire
+    away:
+      name: McMorran, Richard
+      rating: 1615
+      color: W
+      team: Bedford C
+

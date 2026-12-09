@@ -84,6 +84,15 @@ bcl-division-2:
     against: 10½
     points: 8
 
+  - team: Bedford C
+    played: 5
+    won: 3
+    drawn: 1
+    lost: 1
+    for: 14
+    against: 11
+    points: 7
+
   - team: Bedford D
     played: 5
     won: 2
@@ -91,15 +100,6 @@ bcl-division-2:
     lost: 2
     for: 12½
     against: 12½
-    points: 5
-
-  - team: Bedford C
-    played: 4
-    won: 2
-    drawn: 1
-    lost: 1
-    for: 11
-    against: 9
     points: 5
 
   - team: Milton Keynes D
@@ -112,12 +112,12 @@ bcl-division-2:
     points: 4
 
   - team: University of Bedfordshire
-    played: 5
+    played: 6
     won: 1
     drawn: 1
-    lost: 3
-    for: 11½
-    against: 13½
+    lost: 4
+    for: 13½
+    against: 16½
     points: 3
 
   - team: Bedford E
