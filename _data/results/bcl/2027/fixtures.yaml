@@ -103,7 +103,7 @@ bcl-division-1:
     date: Thu 10 Dec 26
     time: "19:30"
     status: OU
-    result: 0 - 0
+    result: 4 - 1
 
   - id: bcl-division-1-thu-10-dec-26-bedford-b-v-leighton-buzzard-a
     hometeam: Bedford B
@@ -111,7 +111,7 @@ bcl-division-1:
     date: Thu 10 Dec 26
     time: "19:30"
     status: OU
-    result: 0 - 0
+    result: 2½ - 2½
 
   - id: bcl-division-1-tue-15-dec-26-luton-a-v-milton-keynes-a
     hometeam: Luton A
@@ -513,7 +513,7 @@ bcl-division-2:
     date: Thu 10 Dec 26
     time: "19:30"
     status: OU
-    result: 0 - 0
+    result: 3½ - 1½
 
   - id: bcl-division-2-tue-15-dec-26-leighton-buzzard-c-v-open-university
     hometeam: Leighton Buzzard C
