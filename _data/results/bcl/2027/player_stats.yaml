@@ -149,19 +149,20 @@ bcl-division-2:
       drawn: 1
       best_win_opponent_rating: 1590
     dexter-caplin-lazard:
-      played: 5
-      won: 2
+      played: 6
+      won: 3
       lost: 1
       drawn: 2
       best_win_opponent_rating: 1552
     james-alexander:
-      played: 5
-      won: 0
+      played: 6
+      won: 1
       lost: 3
       drawn: 2
+      best_win_opponent_rating: 1882
     mark-osborn:
-      played: 4
-      won: 3
+      played: 5
+      won: 4
       lost: 1
       drawn: 0
       best_win_opponent_rating: 1412
@@ -170,9 +171,14 @@ bcl-division-2:
       won: 0
       lost: 1
       drawn: 2
-    vincent-edwards:
-      played: 5
-      won: 5
+    rikin-burse:
+      played: 1
+      won: 1
       lost: 0
       drawn: 0
+    vincent-edwards:
+      played: 6
+      won: 5
+      lost: 0
+      drawn: 1
       best_win_opponent_rating: 1751

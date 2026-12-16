@@ -2343,3 +2343,68 @@ bcl-division-2:
       color: W
       team: Bedford D
 
+  - fixture: bcl-division-2-tue-15-dec-26-leighton-buzzard-c-v-open-university
+    result: 0 - 1
+    home:
+      name: Valentine, Brian J
+      rating: 1882
+      color: B
+      team: Leighton Buzzard C
+    away:
+      name: Alexander, NO'D James
+      rating: 1812
+      color: W
+      team: Open University
+
+  - fixture: bcl-division-2-tue-15-dec-26-leighton-buzzard-c-v-open-university
+    result: ½ - ½
+    home:
+      name: Gallagher, Sean
+      rating: 1559
+      color: W
+      team: Leighton Buzzard C
+    away:
+      name: Edwards, Vincent
+      rating: 1617
+      color: B
+      team: Open University
+
+  - fixture: bcl-division-2-tue-15-dec-26-leighton-buzzard-c-v-open-university
+    result: 0 - 1
+    home:
+      name: Nash, Matthew
+      rating: 0000
+      color: B
+      team: Leighton Buzzard C
+    away:
+      name: Burse, Rikin
+      rating: 1590
+      color: W
+      team: Open University
+
+  - fixture: bcl-division-2-tue-15-dec-26-leighton-buzzard-c-v-open-university
+    result: 0 - 1
+    home:
+      name: Silverstone, Jeremy
+      rating: 0000
+      color: W
+      team: Leighton Buzzard C
+    away:
+      name: Lazard, Dexter
+      rating: 1514
+      color: B
+      team: Open University
+
+  - fixture: bcl-division-2-tue-15-dec-26-leighton-buzzard-c-v-open-university
+    result: 0 - 1
+    home:
+      name: Harden, Russell
+      rating: 0000
+      color: B
+      team: Leighton Buzzard C
+    away:
+      name: Osborn, Mark
+      rating: 1317
+      color: W
+      team: Open University
+

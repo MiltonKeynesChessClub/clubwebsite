@@ -66,23 +66,23 @@ bcl-division-1:
 
 
 bcl-division-2:
-  - team: Leighton Buzzard C
-    played: 5
-    won: 4
-    drawn: 1
-    lost: 0
-    for: 17
-    against: 8
-    points: 9
-
   - team: Open University
-    played: 5
-    won: 4
+    played: 6
+    won: 5
     drawn: 0
     lost: 1
-    for: 14½
-    against: 10½
-    points: 8
+    for: 19
+    against: 11
+    points: 10
+
+  - team: Leighton Buzzard C
+    played: 6
+    won: 4
+    drawn: 1
+    lost: 1
+    for: 17½
+    against: 12½
+    points: 9
 
   - team: Bedford C
     played: 5
