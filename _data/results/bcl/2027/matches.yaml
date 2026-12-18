@@ -911,6 +911,71 @@ bcl-division-1:
       color: W
       team: Leighton Buzzard A
 
+  - fixture: bcl-division-1-tue-15-dec-26-luton-a-v-milton-keynes-a
+    result: 0 - 1
+    home:
+      name: Nelson, Abiodun
+      rating: 1948
+      color: B
+      team: Luton A
+    away:
+      name: Bowler, Andrew
+      rating: 2080
+      color: W
+      team: Milton Keynes A
+
+  - fixture: bcl-division-1-tue-15-dec-26-luton-a-v-milton-keynes-a
+    result: 1 - 0
+    home:
+      name: Hudson, Julian
+      rating: 1938
+      color: W
+      team: Luton A
+    away:
+      name: Elwin, Adrian G
+      rating: 2001
+      color: B
+      team: Milton Keynes A
+
+  - fixture: bcl-division-1-tue-15-dec-26-luton-a-v-milton-keynes-a
+    result: 0 - 1
+    home:
+      name: Oki, Jonadab
+      rating: 1870
+      color: B
+      team: Luton A
+    away:
+      name: Meichel, Eric B
+      rating: 1946
+      color: W
+      team: Milton Keynes A
+
+  - fixture: bcl-division-1-tue-15-dec-26-luton-a-v-milton-keynes-a
+    result: 1 - 0
+    home:
+      name: O'Brien, Thomas P
+      rating: 1866
+      color: W
+      team: Luton A
+    away:
+      name: Senturk, N Ozan NE
+      rating: 1804
+      color: B
+      team: Milton Keynes A
+
+  - fixture: bcl-division-1-tue-15-dec-26-luton-a-v-milton-keynes-a
+    result: 0 - 1
+    home:
+      name: Ozdemir, Kamil
+      rating: 1688
+      color: B
+      team: Luton A
+    away:
+      name: Lorenzini, Giacomo
+      rating: 1679
+      color: W
+      team: Milton Keynes A
+
 
 bcl-division-2:
   - fixture: bcl-division-2-thu-1-oct-26-open-university-v-milton-keynes-d

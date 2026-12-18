@@ -2,14 +2,14 @@
 bcl-division-1:
   Milton Keynes A:
     adrian-elwin:
-      played: 3
+      played: 4
       won: 1
-      lost: 0
+      lost: 1
       drawn: 2
       best_win_opponent_rating: 1755
     andrew-bowler:
-      played: 3
-      won: 1
+      played: 4
+      won: 2
       lost: 2
       drawn: 0
       best_win_opponent_rating: 1950
@@ -20,15 +20,21 @@ bcl-division-1:
       drawn: 1
       best_win_opponent_rating: 1844
     eric-meichel:
-      played: 3
-      won: 2
+      played: 4
+      won: 3
       lost: 1
       drawn: 0
-      best_win_opponent_rating: 1815
-    ozan-senturk:
-      played: 3
-      won: 2
+      best_win_opponent_rating: 1870
+    giacomo-lorenzini:
+      played: 1
+      won: 1
       lost: 0
+      drawn: 0
+      best_win_opponent_rating: 1688
+    ozan-senturk:
+      played: 4
+      won: 2
+      lost: 1
       drawn: 1
       best_win_opponent_rating: 1882
   Milton Keynes B:
